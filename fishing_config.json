@@ -1,0 +1,57 @@
+{
+  "capture_region": {
+    "left": 700,
+    "top": 214,
+    "width": 425,
+    "height": 34
+  },
+  "fish_hsv_low": [
+    40,
+    70,
+    70
+  ],
+  "fish_hsv_high": [
+    95,
+    255,
+    255
+  ],
+  "line_hsv_low": [
+    15,
+    70,
+    70
+  ],
+  "line_hsv_high": [
+    45,
+    255,
+    255
+  ],
+  "bar_hsv_low": [
+    80,
+    40,
+    40
+  ],
+  "bar_hsv_high": [
+    135,
+    255,
+    255
+  ],
+  "left_key": "a",
+  "right_key": "d",
+  "dead_zone_px": 6,
+  "edge_margin_px": 8,
+  "min_blob_area": 35,
+  "min_col_pixels": 2,
+  "max_x_jump": 35,
+  "max_lost_frames": 6,
+  "mask_open_kernel": 3,
+  "mask_close_kernel": 5,
+  "enable_clahe": true,
+  "target_fps": 30,
+  "log_every_n_frames": 1,
+  "test_image_path": "",
+  "debug_window_scale": 1.0,
+  "fullscreen_debug": false,
+  "debug_show_full_monitor": false,
+  "dry_run_default": false,
+  "show_mask_windows": false
+}
